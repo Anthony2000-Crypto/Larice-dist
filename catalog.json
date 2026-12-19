@@ -1,0 +1,720 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-18T23:02:41.249Z",
+  "repository": "Anthony2000-Crypto/Larice-dist",
+  "baseUrl": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/",
+  "tools": [
+    {
+      "id": "password-italtech",
+      "name": "Password",
+      "description": "Gestore di password open source: vault cifrato AES-256-GCM, generatore di password e codici 2FA. Tutto sul dispositivo.",
+      "tagline": "Cassaforte e codici 2FA",
+      "version": "2.3.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/password-italtech/main/desktop/icons/icon-256x256.png",
+      "repo": "https://github.com/Anthony2000-Crypto/password-italtech",
+      "updatedAt": "2026-12-18T22:44:32Z",
+      "license": "MPL-2.0",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech-2.3.2.AppImage",
+            "filename": "password-italtech-2.3.2.AppImage",
+            "size": 81603064,
+            "sha256": "0002e80b78d799d61708839b7593cb6b91f6e7778b1b3d652d5b2fb595dce8f6",
+            "executable": "password-italtech",
+            "package": "password-italtech"
+          },
+          "deb": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech_2.3.2_amd64.deb",
+            "filename": "password-italtech_2.3.2_amd64.deb",
+            "size": 2569796,
+            "sha256": "f3f3cc31f40ed2b584067cd15c693234e2f080afb9adb903e7dc2fac42f7e677",
+            "executable": "password-italtech",
+            "package": "password-ital-tech"
+          },
+          "rpm": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech-2.3.2.x86_64.rpm",
+            "filename": "password-italtech-2.3.2.x86_64.rpm",
+            "size": 2497366,
+            "sha256": "02e09335b9dc5546bdd6b12c68d7207a5241dc50a4da883e9d8c4e74022d1973",
+            "executable": "password-italtech",
+            "package": "password-italtech"
+          },
+          "pkg": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "filename": "password-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "size": 2439939,
+            "sha256": "d967e63ead354e280e37e424a2938645c540cdae2d2c515ebddd4681ae13656a",
+            "executable": "password-italtech",
+            "package": "password-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech-2.3.2-universal.apk",
+            "filename": "password-italtech-2.3.2-universal.apk",
+            "size": 24253140,
+            "sha256": "8c78ec7bda3b8f286e2f5d358d015c262775f1667506094c46f8a061e60369b0",
+            "package": "it.italtech.password"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://github.com/Anthony2000-Crypto/password-italtech/releases/download/v2.3.2/password-italtech-2.3.2-setup.exe",
+            "filename": "password-italtech-2.3.2-setup.exe",
+            "size": 3438460,
+            "sha256": "8ffbb56b49d154ed7c460861562dba4b8feef0ebd0344e443301cc7dc759df01",
+            "installer": "nsis",
+            "executable": "password-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "device-manager-larice",
+      "name": "Device Manager Larice",
+      "description": "Collega uno smartphone Android al computer con ADB: dispositivi, app installate, profili guidati per anziani, bambini e dumb phone, app compagna con launcher e registro modifiche con ripristino. Open source, tutto in locale.",
+      "tagline": "Gestisci il telefono Android dal computer",
+      "version": "0.5.0",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/device-manager-larice/main/desktop/icons/icon-256x256.png",
+      "repo": "https://github.com/Anthony2000-Crypto/device-manager-larice",
+      "updatedAt": "2026-12-18T22:11:53Z",
+      "license": "MPL-2.0",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://github.com/Anthony2000-Crypto/device-manager-larice/releases/download/v0.5.0/device-manager-larice-0.5.0.AppImage",
+            "filename": "device-manager-larice-0.5.0.AppImage",
+            "size": 81955320,
+            "sha256": "62b68a29a846e49c4c3d212a7deef3e072fc59d9431f52badb87e9cf977b660f",
+            "executable": "telefono-italtech",
+            "package": "device-manager-larice"
+          },
+          "deb": {
+            "url": "https://github.com/Anthony2000-Crypto/device-manager-larice/releases/download/v0.5.0/device-manager-larice_0.5.0_amd64.deb",
+            "filename": "device-manager-larice_0.5.0_amd64.deb",
+            "size": 2965284,
+            "sha256": "6b7ac5d167a4004769f87b1da6ec14a7076e6978323dc578cf41cfc124622cdb",
+            "executable": "telefono-italtech",
+            "package": "device-manager-larice"
+          },
+          "rpm": {
+            "url": "https://github.com/Anthony2000-Crypto/device-manager-larice/releases/download/v0.5.0/device-manager-larice-0.5.0.x86_64.rpm",
+            "filename": "device-manager-larice-0.5.0.x86_64.rpm",
+            "size": 2880767,
+            "sha256": "a4b0ae69065a06f2afcde1596ccee683406b5c803d318b13cd299fddc5933b16",
+            "executable": "telefono-italtech",
+            "package": "device-manager-larice"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://github.com/Anthony2000-Crypto/device-manager-larice/releases/download/v0.5.0/device-manager-larice-0.5.0-universal.apk",
+            "filename": "device-manager-larice-0.5.0-universal.apk",
+            "size": 100111,
+            "sha256": "267e629f785e9420b39e9d02d7fd685b56df280b44e4f733e5d1a5c48925cec8",
+            "package": "it.italtech.telefono.compagna"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://github.com/Anthony2000-Crypto/device-manager-larice/releases/download/v0.5.0/device-manager-larice-0.5.0-setup.exe",
+            "filename": "device-manager-larice-0.5.0-setup.exe",
+            "size": 3586189,
+            "sha256": "933f59a7f3ae5cc743a1cbc8a69456af54c3a8fee8dd2a8ada573d4a7e809ede",
+            "installer": "nsis",
+            "executable": "telefono-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "notes-italtech",
+      "name": "Notes",
+      "description": "Note cifrate AES-256 con tag, allegati, cronologia e backup locale.",
+      "tagline": "Note cifrate, anche a mano",
+      "version": "2.3.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/notes-italtech",
+      "updatedAt": "2026-12-16T20:34:28.379Z",
+      "license": "tools/notes-italtech/LICENSE.md",
+      "readme": "tools/notes-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech-2.3.2.AppImage",
+            "filename": "notes-italtech-2.3.2.AppImage",
+            "size": 81598968,
+            "sha256": "4e613d649105150868e332da68c58a00512a3e86c749d8ed2de1d486dbfc2890",
+            "executable": "notes-italtech",
+            "package": "notes-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech_2.3.2_amd64.deb",
+            "filename": "notes-italtech_2.3.2_amd64.deb",
+            "size": 2565750,
+            "sha256": "f30fd071811a90dc1fcd71c39f1d8f6abc1e2b5b44fc2f02496cff40cd31aae6",
+            "executable": "notes-italtech",
+            "package": "notes-ital-tech"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech-2.3.2.x86_64.rpm",
+            "filename": "notes-italtech-2.3.2.x86_64.rpm",
+            "size": 2493911,
+            "sha256": "74214227e6be1171d9f5ba07773aa7f352d53b383d9a9b7aca4b0396a14df324",
+            "executable": "notes-italtech",
+            "package": "notes-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "filename": "notes-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "size": 2435141,
+            "sha256": "fe63bf945c49082b9cd1735401e8d884aba38383aa58564236d1fe8e704b2d07",
+            "executable": "notes-italtech",
+            "package": "notes-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech-2.3.2-universal.apk",
+            "filename": "notes-italtech-2.3.2-universal.apk",
+            "size": 23900125,
+            "sha256": "81944172170abb6f2688ac182286117ada5d6fc17df709ff57d1e02946b05808",
+            "package": "it.italtech.notes"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/notes-italtech/latest/notes-italtech-2.3.2-setup.exe",
+            "filename": "notes-italtech-2.3.2-setup.exe",
+            "size": 3440004,
+            "sha256": "2046e56a96b50084b49d82b995402682a03d05a59215b6f2452444d3b8ec0204",
+            "installer": "nsis",
+            "executable": "notes-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "anonymizer-italtech",
+      "name": "Anonymizer",
+      "description": "Anonimizza e redige dati sensibili in testo, CSV, JSON e documenti.",
+      "tagline": "Ripulisci i dati sensibili",
+      "version": "2.3.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/anonymizer-italtech",
+      "updatedAt": "2026-12-16T20:34:28.854Z",
+      "license": "tools/anonymizer-italtech/LICENSE.md",
+      "readme": "tools/anonymizer-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech-2.3.2.AppImage",
+            "filename": "anonymizer-italtech-2.3.2.AppImage",
+            "size": 81623544,
+            "sha256": "29395e191f32d7e72bd4a9867e4cfbb70589d075f0e8987cf1073d14b4fc4caf",
+            "executable": "anonymizer",
+            "package": "anonymizer-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech_2.3.2_amd64.deb",
+            "filename": "anonymizer-italtech_2.3.2_amd64.deb",
+            "size": 2594416,
+            "sha256": "5d3bb9541c92418a431788cb2377292cf194795f0859eb5241cad508a9cb8774",
+            "executable": "anonymizer",
+            "package": "anonymizer-ital-tech"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech-2.3.2.x86_64.rpm",
+            "filename": "anonymizer-italtech-2.3.2.x86_64.rpm",
+            "size": 2520558,
+            "sha256": "4fac771df41ee53934812e2ca1dfb9add3edd9478c3203ceedd0eeb87afc7e9b",
+            "executable": "anonymizer",
+            "package": "anonymizer-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "filename": "anonymizer-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "size": 2452419,
+            "sha256": "06460867a75373e27668140c44ac5d3dd9c78016346ee5a8d4e4e5c6bb5510a6",
+            "executable": "anonymizer",
+            "package": "anonymizer-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech-2.3.2-universal.apk",
+            "filename": "anonymizer-italtech-2.3.2-universal.apk",
+            "size": 23924685,
+            "sha256": "00962b769070154a7d5835b3930c5cda88d674330d2856feeee369e13a922ab9",
+            "package": "it.italtech.anonymizer"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/anonymizer-italtech/latest/anonymizer-italtech-2.3.2-setup.exe",
+            "filename": "anonymizer-italtech-2.3.2-setup.exe",
+            "size": 3449502,
+            "sha256": "0bc381cd759a801a618c9b357a52210c7eb6d217b103cc4f26e43923e5843a93",
+            "installer": "nsis",
+            "executable": "anonymizer.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "clipboard-italtech",
+      "name": "Clipboard",
+      "description": "Cronologia appunti locale con ricerca, gruppi e backup cifrato.",
+      "tagline": "Appunti con memoria",
+      "version": "2.3.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/clipboard-italtech",
+      "updatedAt": "2026-12-16T20:34:29.247Z",
+      "license": "tools/clipboard-italtech/LICENSE.md",
+      "readme": "tools/clipboard-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech-2.3.2.AppImage",
+            "filename": "clipboard-italtech-2.3.2.AppImage",
+            "size": 81611256,
+            "sha256": "838f4b945dc3bbea3e9a07d70ccb44312dc608090375170e9f77ba153345a32f",
+            "executable": "clipboard-italtech",
+            "package": "clipboard-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech_2.3.2_amd64.deb",
+            "filename": "clipboard-italtech_2.3.2_amd64.deb",
+            "size": 2580174,
+            "sha256": "dfaea1ca91eb101f55e20c3f26e830da9eed2da7c48d2989a1420103cdd69617",
+            "executable": "clipboard-italtech",
+            "package": "clipboard-ital-tech"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech-2.3.2.x86_64.rpm",
+            "filename": "clipboard-italtech-2.3.2.x86_64.rpm",
+            "size": 2507199,
+            "sha256": "38e018cf7769485342519982d6df69a0dd8c55b1e07ab18eaee3eb20c6edb67e",
+            "executable": "clipboard-italtech",
+            "package": "clipboard-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "filename": "clipboard-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "size": 2444571,
+            "sha256": "c54734da3303326f8c07cd51519867da59d43030c71275bfb731e728c99c1f78",
+            "executable": "clipboard-italtech",
+            "package": "clipboard-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech-2.3.2-universal.apk",
+            "filename": "clipboard-italtech-2.3.2-universal.apk",
+            "size": 23945197,
+            "sha256": "3b02e9346f89c674ed415d465a1947e9fa83f0346acd1f92d58d5a0f082c9653",
+            "package": "it.italtech.clipboard"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/clipboard-italtech/latest/clipboard-italtech-2.3.2-setup.exe",
+            "filename": "clipboard-italtech-2.3.2-setup.exe",
+            "size": 3450772,
+            "sha256": "fdb6948b96437906e0b11daebb2b6d6a9dda8e412b0c07c555053a5e4ddd68bd",
+            "installer": "nsis",
+            "executable": "clipboard-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "recorder-italtech",
+      "name": "Recorder",
+      "description": "Registra schermo, finestra e audio in locale ed esporta MP4/WebM.",
+      "tagline": "Registra schermo e audio",
+      "version": "2.3.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/recorder-italtech",
+      "updatedAt": "2026-12-16T20:34:29.669Z",
+      "license": "tools/recorder-italtech/LICENSE.md",
+      "readme": "tools/recorder-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech-2.3.2.AppImage",
+            "filename": "recorder-italtech-2.3.2.AppImage",
+            "size": 81594872,
+            "sha256": "c82927cdbdc0c585e1914fe6c2834d28e209785a6278ae318be236fcba50c997",
+            "executable": "recorder-italtech",
+            "package": "recorder-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech_2.3.2_amd64.deb",
+            "filename": "recorder-italtech_2.3.2_amd64.deb",
+            "size": 2561016,
+            "sha256": "814601aee80a2cebe3936b410cc06c29736c3f901d998b3bc5edfb296e2b3645",
+            "executable": "recorder-italtech",
+            "package": "recorder-ital-tech"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech-2.3.2.x86_64.rpm",
+            "filename": "recorder-italtech-2.3.2.x86_64.rpm",
+            "size": 2489584,
+            "sha256": "70d09a4e06b626878b2e133715afd52ec02d986b990b1b800b6b9e9e9a11d13b",
+            "executable": "recorder-italtech",
+            "package": "recorder-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "filename": "recorder-italtech-2.3.2-1-x86_64.pkg.tar.zst",
+            "size": 2432192,
+            "sha256": "7b7ef721d170f69ba984a7af7e072c1d526690079b0c4bbaf217cbac9ca41ad2",
+            "executable": "recorder-italtech",
+            "package": "recorder-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech-2.3.2-universal.apk",
+            "filename": "recorder-italtech-2.3.2-universal.apk",
+            "size": 23830505,
+            "sha256": "83e1d0c2f9e4d1bf5285c752c176fc6f788896abfb859c59f6938bc9ea338ea6",
+            "package": "it.italtech.recorder"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/recorder-italtech/latest/recorder-italtech-2.3.2-setup.exe",
+            "filename": "recorder-italtech-2.3.2-setup.exe",
+            "size": 3419708,
+            "sha256": "2a2ba015b598d16780eeb76a87fe5eced9f9d3101944466dc63a72862eebda56",
+            "installer": "nsis",
+            "executable": "recorder-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "gioco-italtech",
+      "name": "The Offline Rebellion",
+      "description": "The Offline Rebellion. Cabinato stealth, storia 3D in prima persona e città esplorabile, con cinque canzoni nel jukebox del bar. Tutto offline, nessun account.",
+      "tagline": "Storia e arcade offline",
+      "version": "1.0.9",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/gioco-italtech",
+      "updatedAt": "2026-12-16T20:39:11.950Z",
+      "license": "tools/gioco-italtech/LICENSE.md",
+      "readme": "tools/gioco-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech-1.0.9.AppImage",
+            "filename": "gioco-italtech-1.0.9.AppImage",
+            "size": 104851960,
+            "sha256": "1844fd835ccf56be60631df119ef03b5427c226844628305cd983fa416f811fd",
+            "executable": "gioco-italtech",
+            "package": "gioco-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech_1.0.9_amd64.deb",
+            "filename": "gioco-italtech_1.0.9_amd64.deb",
+            "size": 26991110,
+            "sha256": "2b6a60ea0b7de87c2733a462e4476482eece8fac62ef62be031ec0ab03470f43",
+            "executable": "gioco-italtech",
+            "package": "the-offline-rebellion"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech-1.0.9.x86_64.rpm",
+            "filename": "gioco-italtech-1.0.9.x86_64.rpm",
+            "size": 26946163,
+            "sha256": "d4eabe710baace524617d51c59cb09963fd5433bcb534eccabf0c6c33cdb1b45",
+            "executable": "gioco-italtech",
+            "package": "gioco-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech-1.0.9-1-x86_64.pkg.tar.zst",
+            "filename": "gioco-italtech-1.0.9-1-x86_64.pkg.tar.zst",
+            "size": 26924600,
+            "sha256": "9e7b01cb664ad8ffffc01e3e6115009aa38540aa49e445e04390a56baba501c2",
+            "executable": "gioco-italtech",
+            "package": "gioco-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech-1.0.9-universal.apk",
+            "filename": "gioco-italtech-1.0.9-universal.apk",
+            "size": 31521481,
+            "sha256": "7621a162dfd240d7ba9547b684b5c11998f4d36d42bb5372fa3b1e50ceac6692",
+            "package": "it.italtech.gioco"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/gioco-italtech/latest/gioco-italtech-1.0.9-setup.exe",
+            "filename": "gioco-italtech-1.0.9-setup.exe",
+            "size": 28697447,
+            "sha256": "19eaf7205c4b86f5f8bf5d8ade79259cc6fee94e8c0d2cb18fe4f8bb67d5d584",
+            "installer": "nsis",
+            "executable": "gioco-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "meridiana-italtech",
+      "name": "Meridiana",
+      "description": "IDE locale con agenti AI, Officina per problemi e test, registro temporale reversibile, anteprima live e terminale. Ollama e API con la tua chiave, zero cloud.",
+      "tagline": "L'IDE che non perde niente",
+      "version": "2.0.3",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/meridiana-italtech",
+      "updatedAt": "2026-12-15T16:33:58.100Z",
+      "license": "tools/meridiana-italtech/LICENSE.md",
+      "readme": "tools/meridiana-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/latest/meridiana-italtech-2.0.3.AppImage",
+            "filename": "meridiana-italtech-2.0.3.AppImage",
+            "size": 94620152,
+            "sha256": "8133f6e077f590a7882815738e082662916b333359754811f14d0a1c900d4546",
+            "executable": "meridiana-italtech",
+            "package": "meridiana-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/latest/meridiana-italtech_2.0.3_amd64.deb",
+            "filename": "meridiana-italtech_2.0.3_amd64.deb",
+            "size": 14837160,
+            "sha256": "d10e270706da170b4ec954fd9716f36c36fb0ffbb8902473be1dcfe787c29600",
+            "executable": "meridiana-italtech",
+            "package": "meridiana-ital-tech"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/latest/meridiana-italtech-2.0.3.x86_64.rpm",
+            "filename": "meridiana-italtech-2.0.3.x86_64.rpm",
+            "size": 14738437,
+            "sha256": "8fdf34351000cff6cfcf5a2c60e4202a377c0f5ca67072424574ae93850bfde7",
+            "executable": "meridiana-italtech",
+            "package": "meridiana-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/latest/meridiana-italtech-2.0.3-1-x86_64.pkg.tar.zst",
+            "filename": "meridiana-italtech-2.0.3-1-x86_64.pkg.tar.zst",
+            "size": 14517098,
+            "sha256": "b9af30246072bea450fd971f361aa9b496fa0a58ae4aa7e90fafa31d63f5089d",
+            "executable": "meridiana-italtech",
+            "package": "meridiana-italtech"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/meridiana-italtech/latest/meridiana-italtech-2.0.3-setup.exe",
+            "filename": "meridiana-italtech-2.0.3-setup.exe",
+            "size": 18809364,
+            "sha256": "05252b2f7d8d8aaf7429b4019d61dc4323aec839aed768320b2e8591d5c04202",
+            "installer": "nsis",
+            "executable": "meridiana-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "send-italtech",
+      "name": "Send",
+      "description": "Trasferimento di file e testo tra Windows, Linux e Android sulla stessa rete locale. TLS con pinning, hash SHA-256, ripresa dei trasferimenti e nessun cloud.",
+      "tagline": "File e testo, solo sulla tua rete",
+      "version": "0.3.3",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/send-italtech",
+      "updatedAt": "2026-12-16T20:34:31.009Z",
+      "license": "tools/send-italtech/LICENSE.md",
+      "readme": "tools/send-italtech/README.md",
+      "platforms": {
+        "linux-x64": {
+          "appimage": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech-0.3.3.AppImage",
+            "filename": "send-italtech-0.3.3.AppImage",
+            "size": 84023800,
+            "sha256": "158614a84e299e4ef6d558c2a50651edc170ec09ff662e461b4ca6ecaaa18db8",
+            "executable": "send-italtech",
+            "package": "send-italtech"
+          },
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech_0.3.3_amd64.deb",
+            "filename": "send-italtech_0.3.3_amd64.deb",
+            "size": 5262226,
+            "sha256": "8b1c9563d5476b2001ce019f9a08cafd31883b0437d41e2d64d68cc83c4390b6",
+            "executable": "send-italtech",
+            "package": "send"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech-0.3.3.x86_64.rpm",
+            "filename": "send-italtech-0.3.3.x86_64.rpm",
+            "size": 5102582,
+            "sha256": "2ca81bcbbf1b93d6ada4db332dbfa31f62c2a656b97cdb56907deed21c58c1d5",
+            "executable": "send-italtech",
+            "package": "send-italtech"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech-0.3.3-1-x86_64.pkg.tar.zst",
+            "filename": "send-italtech-0.3.3-1-x86_64.pkg.tar.zst",
+            "size": 5017629,
+            "sha256": "7713edde88356e8b0d8f1a45005f002a9ba9ebdd91d7b5942603274fc33dab2c",
+            "executable": "send-italtech",
+            "package": "send-italtech"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech-0.3.3-universal.apk",
+            "filename": "send-italtech-0.3.3-universal.apk",
+            "size": 47905785,
+            "sha256": "a7a0d413e04c42d5b5d2cbd4cc3cd2057cc548ab5172a36b89b954783549ebd0",
+            "package": "it.italtech.send"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/send-italtech/latest/send-italtech-0.3.3-setup.exe",
+            "filename": "send-italtech-0.3.3-setup.exe",
+            "size": 5252560,
+            "sha256": "cc828c71f5cc2453dd8c926b9b2d2cefd2bb00602168b050a153c81e298de9f8",
+            "installer": "nsis",
+            "executable": "send-italtech.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "video-editor-larice",
+      "name": "Video Editor Larice",
+      "description": "Montaggio video con timeline, tracce multiple, esportazione e nessun caricamento in rete: i file restano sul dispositivo.",
+      "tagline": "Monta video in locale",
+      "version": "5.6.2",
+      "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/icon.png",
+      "repo": "https://github.com/Anthony2000-Crypto/Larice-dist/tree/main/tools/video-editor-larice",
+      "updatedAt": "2026-12-16T20:39:11.989Z",
+      "license": "tools/video-editor-larice/LICENSE.md",
+      "readme": "tools/video-editor-larice/README.md",
+      "platforms": {
+        "linux-x64": {
+          "deb": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/latest/video-editor-larice_5.6.2_amd64.deb",
+            "filename": "video-editor-larice_5.6.2_amd64.deb",
+            "size": 97163104,
+            "sha256": "47e6c902ca8eaf765d35d0c5e18c5639ef40125a563c5cfe4fbf60ba8f743396",
+            "executable": "video-editor-italtech",
+            "package": "video-editor-larice"
+          },
+          "rpm": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/latest/video-editor-larice-5.6.2.x86_64.rpm",
+            "filename": "video-editor-larice-5.6.2.x86_64.rpm",
+            "size": 97018512,
+            "sha256": "ce2a29206b42b344d625ac1d6f34bd32e65ca123229792f413b1b8922c2f5f4f",
+            "executable": "video-editor-italtech",
+            "package": "video-editor-larice"
+          },
+          "pkg": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/latest/video-editor-larice-5.6.2-1-x86_64.pkg.tar.zst",
+            "filename": "video-editor-larice-5.6.2-1-x86_64.pkg.tar.zst",
+            "size": 96407623,
+            "sha256": "21ea2d4adedbbe50648177d82a31ba4b659ec500007337d714ff443240636fc3",
+            "executable": "video-editor-italtech",
+            "package": "video-editor-larice"
+          }
+        },
+        "android": {
+          "apk": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/latest/video-editor-larice-5.6.2-universal.apk",
+            "filename": "video-editor-larice-5.6.2-universal.apk",
+            "size": 99461840,
+            "sha256": "f3a00003969e69c2c2f233882a67fcc759361fcf85beef6ba314d9f83a42c9b3",
+            "package": "it.italtech.videoeditor"
+          }
+        },
+        "windows-x64": {
+          "nsis": {
+            "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/tools/video-editor-larice/latest/video-editor-larice-5.6.2-setup.exe",
+            "filename": "video-editor-larice-5.6.2-setup.exe",
+            "size": 93609296,
+            "sha256": "a4cc594b140e87becc2696656049b8fdcc20b85cf521bd46c39e634dc60b64f1",
+            "installer": "nsis",
+            "executable": "video-editor-italtech.exe"
+          }
+        }
+      }
+    }
+  ],
+  "launcher": {
+    "id": "italtech-launcher",
+    "name": "Larice App Store",
+    "version": "1.2.3",
+    "tagline": "Installa e aggiorna la suite",
+    "updatedAt": "2026-12-16T20:34:31.953Z",
+    "platforms": {
+      "linux-x64": {
+        "appimage": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher-1.2.3.AppImage",
+          "filename": "italtech-launcher-1.2.3.AppImage",
+          "version": "1.2.3",
+          "size": 83343864,
+          "sha256": "064cedaedc78fec0cac545b9e27c0c3540fe58d4378e9678469f81e93f82f7d7",
+          "executable": "italtech-launcher",
+          "package": "italtech-launcher"
+        },
+        "deb": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher_1.2.3_amd64.deb",
+          "filename": "italtech-launcher_1.2.3_amd64.deb",
+          "version": "1.2.3",
+          "size": 4096692,
+          "sha256": "dc609e5efde00ac2e0abf5ee2fc74178e7f466791232b8d22b792c7f1e749e76",
+          "executable": "italtech-launcher",
+          "package": "ital-tech-app-suite-store"
+        },
+        "rpm": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher-1.2.3.x86_64.rpm",
+          "filename": "italtech-launcher-1.2.3.x86_64.rpm",
+          "version": "1.2.3",
+          "size": 4013384,
+          "sha256": "318affae235d7d1b48a87722101813524e2c25ec6657fa7bc2cac69d71fcbe62",
+          "executable": "italtech-launcher",
+          "package": "italtech-launcher"
+        },
+        "pkg": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher-1.2.3-1-x86_64.pkg.tar.zst",
+          "filename": "italtech-launcher-1.2.3-1-x86_64.pkg.tar.zst",
+          "version": "1.2.3",
+          "size": 3777225,
+          "sha256": "465611651a7a04b481e53b9495e065c8e6957bf42062f40adc9524b6256ea089",
+          "executable": "italtech-launcher",
+          "package": "italtech-launcher"
+        }
+      },
+      "android": {
+        "apk": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher-1.2.3-universal.apk",
+          "filename": "italtech-launcher-1.2.3-universal.apk",
+          "version": "1.2.3",
+          "size": 37428313,
+          "sha256": "9d2e832de9f83010a53dc6ae4fb5e9d021ab7562eaa7b51037c0516bc546bcca",
+          "package": "it.italtech.launcher"
+        }
+      },
+      "windows-x64": {
+        "nsis": {
+          "url": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/latest/italtech-launcher-1.2.3-setup.exe",
+          "filename": "italtech-launcher-1.2.3-setup.exe",
+          "version": "1.2.3",
+          "size": 4638049,
+          "sha256": "9b034724640105c45a5cded4673acfaddeada794ca8a0a5011786d7890855a81",
+          "installer": "nsis",
+          "executable": "italtech-launcher.exe"
+        }
+      }
+    },
+    "icon": "https://raw.githubusercontent.com/Anthony2000-Crypto/Larice-dist/main/launcher/icon.png"
+  }
+}
